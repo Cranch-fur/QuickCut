@@ -1,0 +1,48 @@
+#include <winver.h>
+
+/* The first icon is the one Windows shows for the program, the window uses it too. */
+1 ICON "Resources/QuickCut.ico"
+
+/* The built-in languages, see Language.h. */
+LANGUAGE_AR RCDATA "Languages/ar.txt"
+LANGUAGE_BN RCDATA "Languages/bn.txt"
+LANGUAGE_DE RCDATA "Languages/de.txt"
+LANGUAGE_ES RCDATA "Languages/es.txt"
+LANGUAGE_FR RCDATA "Languages/fr.txt"
+LANGUAGE_HI RCDATA "Languages/hi.txt"
+LANGUAGE_ID RCDATA "Languages/id.txt"
+LANGUAGE_IT RCDATA "Languages/it.txt"
+LANGUAGE_JA RCDATA "Languages/ja.txt"
+LANGUAGE_KO RCDATA "Languages/ko.txt"
+LANGUAGE_PL RCDATA "Languages/pl.txt"
+LANGUAGE_PT RCDATA "Languages/pt.txt"
+LANGUAGE_TR RCDATA "Languages/tr.txt"
+LANGUAGE_UR RCDATA "Languages/ur.txt"
+LANGUAGE_VI RCDATA "Languages/vi.txt"
+LANGUAGE_ZH RCDATA "Languages/zh.txt"
+
+/* The version is also in Updates.h, QuickCut.manifest and the script of the installer. */
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+	BLOCK "StringFileInfo"
+	BEGIN
+		BLOCK "040904B0"
+		BEGIN
+			VALUE "CompanyName", "Cranch the Wolf"
+			VALUE "FileDescription", "QuickCut"
+			VALUE "FileVersion", "1.0.0.0"
+			VALUE "LegalCopyright", "Copyright (c) 2026 Cranch the Wolf"
+			VALUE "OriginalFilename", "QuickCut.exe"
+			VALUE "ProductName", "QuickCut"
+			VALUE "ProductVersion", "1.0.0.0"
+		END
+	END
+	BLOCK "VarFileInfo"
+	BEGIN
+		VALUE "Translation", 0x0409, 0x04B0
+	END
+END

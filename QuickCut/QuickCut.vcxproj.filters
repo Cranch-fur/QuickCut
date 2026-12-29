@@ -1,0 +1,898 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="App">
+      <UniqueIdentifier>{366FB6EF-8A29-5917-8357-4DA8692A4B0D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor">
+      <UniqueIdentifier>{C27AE3F3-BD4F-5F96-8246-871512A25A33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Core">
+      <UniqueIdentifier>{12A22D5E-7CBA-5DB4-8CDA-0B73A094C53E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Timeline">
+      <UniqueIdentifier>{394064AF-56CD-5F0A-BAC9-BA052172A77E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Playback and Export">
+      <UniqueIdentifier>{6A5E9184-6558-5F01-9406-4C370E64E28F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Panels">
+      <UniqueIdentifier>{4BBAAD0B-ABBD-5EA8-980F-630F63122E6F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Library">
+      <UniqueIdentifier>{6DBB0FAF-6F22-5822-8CAE-D370462790B4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Text and Speech">
+      <UniqueIdentifier>{10CA359A-77A2-55F9-BCB2-B30BD2AD753D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Tools">
+      <UniqueIdentifier>{13DE15E5-F420-5C99-8D4A-05C9B70578FB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Agent">
+      <UniqueIdentifier>{09869B8F-D95B-5AAB-B9F5-F0132816A09E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Timeline">
+      <UniqueIdentifier>{D917392D-6B0F-5913-9FFB-3E5A668DC1A0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Media">
+      <UniqueIdentifier>{E65853EF-B6E1-54D4-BF4C-A7746D44BD99}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Media\Core">
+      <UniqueIdentifier>{58736024-87B4-5972-9E9B-AB83FA15D0C4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Media\Export">
+      <UniqueIdentifier>{2077E3C2-1D8B-5BC3-9895-6108BC8EA293}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Media\Effects">
+      <UniqueIdentifier>{8EBFCD36-5265-57D7-B49F-38B0C0F8781A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Media\Upscaling">
+      <UniqueIdentifier>{632520F8-6E9E-5338-9B14-950A70056901}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sound">
+      <UniqueIdentifier>{559DDBEA-5887-54C2-8AB4-1109DBADDA15}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Project and Settings">
+      <UniqueIdentifier>{53EC7696-2074-573B-8B96-998F1E1DB21A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{09BCC568-E417-5DBD-A775-3F35D89787D9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Application">
+      <UniqueIdentifier>{E5165849-99B5-53AB-88D1-E5A54B55C536}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Languages">
+      <UniqueIdentifier>{2C385858-18B2-5D03-A6C0-BB0CECCF093D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Previews">
+      <UniqueIdentifier>{2571BAA5-4BBC-57D9-950A-F04509CB3EFC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Transitions">
+      <UniqueIdentifier>{8D28649A-17B2-5F2E-8B17-1D5CBC997ACB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Particles">
+      <UniqueIdentifier>{E4596699-28BD-5850-AA3A-C5DC097D5DAA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\FFmpeg">
+      <UniqueIdentifier>{27D5C69A-19AF-5968-8595-CEEC92D983A0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Libraries">
+      <UniqueIdentifier>{7744E2D3-A0E9-5161-B5C1-93B27CBADE5E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Libraries\Upscalers">
+      <UniqueIdentifier>{6D916655-0209-598C-A3BD-630071A42916}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Libraries\Subject">
+      <UniqueIdentifier>{D1538F84-2134-5A41-9600-8E81EC27EEEB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Libraries\Speech">
+      <UniqueIdentifier>{5422E538-EF42-5216-B324-FB0B770EBF87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Licenses">
+      <UniqueIdentifier>{A333E8FD-4620-573C-93D9-5173136F3F82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Third Party">
+      <UniqueIdentifier>{2E99584B-5D9D-5C49-A424-50C542E0D217}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Third Party\FSR">
+      <UniqueIdentifier>{31E260D5-A6CE-5BAD-94D9-F545A9DFEB80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Third Party\nanosvg">
+      <UniqueIdentifier>{B730B0D3-3789-576A-A234-094C7A31C250}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Third Party\ONNX Runtime">
+      <UniqueIdentifier>{39417FD4-3957-5A96-B125-1B2E1E21A7EB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AgentDialog.cpp">
+      <Filter>Agent</Filter>
+    </ClCompile>
+    <ClCompile Include="AgentProtocol.cpp">
+      <Filter>Agent</Filter>
+    </ClCompile>
+    <ClCompile Include="AgentServer.cpp">
+      <Filter>Agent</Filter>
+    </ClCompile>
+    <ClCompile Include="Cameras.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="Captions.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="Chapters.cpp">
+      <Filter>Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="ClipPanel.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="ComputerSound.cpp">
+      <Filter>Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="CrashReport.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="CurveEditor.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="Downloads.cpp">
+      <Filter>Project and Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorAgent.cpp">
+      <Filter>Agent</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorCache.cpp">
+      <Filter>Editor\Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorCameras.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorCompounds.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorControls.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorDetails.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorExport.cpp">
+      <Filter>Editor\Playback and Export</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorMediaList.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorMenus.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorMeters.cpp">
+      <Filter>Editor\Playback and Export</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorParts.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorPlatforms.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorPopups.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorQueue.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorSound.cpp">
+      <Filter>Editor\Playback and Export</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorStutters.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorSubjects.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorTour.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorTranscript.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameMotion.cpp">
+      <Filter>Media\Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="GraphicsCard.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="HdrLights.cpp">
+      <Filter>Media\Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="Json.cpp">
+      <Filter>Project and Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="LookPainter.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="MediaExport.cpp">
+      <Filter>Media\Export</Filter>
+    </ClCompile>
+    <ClCompile Include="MediaHardware.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="MediaLabels.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="MediaParts.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="MediaPictures.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="MediaStreams.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="MediaTools.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="MessageBox.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="MusicBeats.cpp">
+      <Filter>Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="PictureScaling.cpp">
+      <Filter>Media\Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="PreviewCache.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="ProxyFiles.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="ReadyLooks.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="SettingsPanel.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundAnalysis.cpp">
+      <Filter>Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundMixer.cpp">
+      <Filter>Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="SpeechVoices.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="StutterFinder.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="SubjectFinder.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="Templates.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="Cover.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="TextPanel.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="TextSettings.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="TransitionPanel.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="ToolPanels.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="ScreenRecorder.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorTools.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorProject.cpp">
+      <Filter>Editor\Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="Settings.cpp">
+      <Filter>Project and Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="SettingsDialog.cpp">
+      <Filter>Project and Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="ClipRenderer.cpp">
+      <Filter>Media\Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="TextRenderer.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="ClipSettings.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorClips.cpp">
+      <Filter>Editor\Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorLayout.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorPlayer.cpp">
+      <Filter>Editor\Playback and Export</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorScene.cpp">
+      <Filter>Editor\Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameLoader.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="Icons.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="Keyframes.cpp">
+      <Filter>Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="MotionAnalysis.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="ProjectFile.cpp">
+      <Filter>Project and Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="PropertyList.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundRecorder.cpp">
+      <Filter>Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="Timeline.cpp">
+      <Filter>Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="QuickCutApp.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="Editor.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorLibrary.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorTabs.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorTasks.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorTexts.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="Gallery.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="Home.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="Hotkeys.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Language.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="LanguageRussian.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="Looks.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="LoadingOverlay.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="Media.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Shell.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundLibrary.cpp">
+      <Filter>Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="SvgImage.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="TimelineItems.cpp">
+      <Filter>Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="Translator.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="TrendTexts.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="TrendTransitions.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="Updates.cpp">
+      <Filter>Project and Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="UpscaleCard.cpp">
+      <Filter>Media\Upscaling</Filter>
+    </ClCompile>
+    <ClCompile Include="UpscaleLibraries.cpp">
+      <Filter>Media\Upscaling</Filter>
+    </ClCompile>
+    <ClCompile Include="Upscaler.cpp">
+      <Filter>Media\Upscaling</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AgentDialog.h">
+      <Filter>Agent</Filter>
+    </ClInclude>
+    <ClInclude Include="AgentProtocol.h">
+      <Filter>Agent</Filter>
+    </ClInclude>
+    <ClInclude Include="AgentServer.h">
+      <Filter>Agent</Filter>
+    </ClInclude>
+    <ClInclude Include="Cameras.h">
+      <Filter>Editor\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Captions.h">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClInclude>
+    <ClInclude Include="Chapters.h">
+      <Filter>Timeline</Filter>
+    </ClInclude>
+    <ClInclude Include="ClipPanel.h">
+      <Filter>Editor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="ComputerSound.h">
+      <Filter>Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="CrashReport.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="CurveEditor.h">
+      <Filter>Editor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="Downloads.h">
+      <Filter>Project and Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorMeters.h">
+      <Filter>Editor\Playback and Export</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorParts.h">
+      <Filter>Editor\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorTour.h">
+      <Filter>Editor\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorTranscript.h">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClInclude>
+    <ClInclude Include="Fsr\ffx_api.h">
+      <Filter>Third Party\FSR</Filter>
+    </ClInclude>
+    <ClInclude Include="Fsr\ffx_api_dx12.h">
+      <Filter>Third Party\FSR</Filter>
+    </ClInclude>
+    <ClInclude Include="Fsr\ffx_api_types.h">
+      <Filter>Third Party\FSR</Filter>
+    </ClInclude>
+    <ClInclude Include="Fsr\ffx_framegeneration.h">
+      <Filter>Third Party\FSR</Filter>
+    </ClInclude>
+    <ClInclude Include="Fsr\ffx_framegeneration_api_types.h">
+      <Filter>Third Party\FSR</Filter>
+    </ClInclude>
+    <ClInclude Include="Fsr\ffx_upscale.h">
+      <Filter>Third Party\FSR</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameMotion.h">
+      <Filter>Media\Effects</Filter>
+    </ClInclude>
+    <ClInclude Include="GraphicsCard.h">
+      <Filter>Media\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="HdrLights.h">
+      <Filter>Media\Effects</Filter>
+    </ClInclude>
+    <ClInclude Include="Json.h">
+      <Filter>Project and Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="LookPainter.h">
+      <Filter>Editor\Library</Filter>
+    </ClInclude>
+    <ClInclude Include="MediaParts.h">
+      <Filter>Media\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="MusicBeats.h">
+      <Filter>Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="PictureScaling.h">
+      <Filter>Media\Effects</Filter>
+    </ClInclude>
+    <ClInclude Include="PreviewCache.h">
+      <Filter>Editor\Library</Filter>
+    </ClInclude>
+    <ClInclude Include="ProxyFiles.h">
+      <Filter>Editor\Library</Filter>
+    </ClInclude>
+    <ClInclude Include="ReadyLooks.h">
+      <Filter>Editor\Library</Filter>
+    </ClInclude>
+    <ClInclude Include="SettingsPanel.h">
+      <Filter>Editor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="MessageBox.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="SoundAnalysis.h">
+      <Filter>Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="SoundMixer.h">
+      <Filter>Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="SpeechVoices.h">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClInclude>
+    <ClInclude Include="StutterFinder.h">
+      <Filter>Editor\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="SubjectFinder.h">
+      <Filter>Editor\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Templates.h">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClInclude>
+    <ClInclude Include="Cover.h">
+      <Filter>Editor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="TextPanel.h">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClInclude>
+    <ClInclude Include="TextRenderer.h">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClInclude>
+    <ClInclude Include="TextSettings.h">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClInclude>
+    <ClInclude Include="TransitionPanel.h">
+      <Filter>Editor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="ToolPanels.h">
+      <Filter>Editor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="Settings.h">
+      <Filter>Project and Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="SettingsDialog.h">
+      <Filter>Project and Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="ScreenRecorder.h">
+      <Filter>Editor\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="ClipRenderer.h">
+      <Filter>Media\Effects</Filter>
+    </ClInclude>
+    <ClInclude Include="ClipSettings.h">
+      <Filter>Editor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameLoader.h">
+      <Filter>Editor\Library</Filter>
+    </ClInclude>
+    <ClInclude Include="Icons.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="Keyframes.h">
+      <Filter>Timeline</Filter>
+    </ClInclude>
+    <ClInclude Include="MotionAnalysis.h">
+      <Filter>Editor\Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="ProjectFile.h">
+      <Filter>Project and Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="PropertyList.h">
+      <Filter>Editor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>Timeline</Filter>
+    </ClInclude>
+    <ClInclude Include="SoundRecorder.h">
+      <Filter>Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="Timeline.h">
+      <Filter>Timeline</Filter>
+    </ClInclude>
+    <ClInclude Include="QuickCutApp.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="LaunchOptions.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="Editor.h">
+      <Filter>Editor\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorLibrary.h">
+      <Filter>Editor\Library</Filter>
+    </ClInclude>
+    <ClInclude Include="Gallery.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="Home.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="Hotkeys.h">
+      <Filter>Editor\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Language.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="Looks.h">
+      <Filter>Editor\Library</Filter>
+    </ClInclude>
+    <ClInclude Include="LoadingOverlay.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="Media.h">
+      <Filter>Media\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Shell.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="SoundLibrary.h">
+      <Filter>Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="SvgImage.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="TimelineItems.h">
+      <Filter>Timeline</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\nanosvg\nanosvg.h">
+      <Filter>Third Party\nanosvg</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\nanosvg\nanosvgrast.h">
+      <Filter>Third Party\nanosvg</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\onnxruntime\onnxruntime_c_api.h">
+      <Filter>Third Party\ONNX Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="Translator.h">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClInclude>
+    <ClInclude Include="TrendTexts.h">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClInclude>
+    <ClInclude Include="TrendTransitions.h">
+      <Filter>Editor\Library</Filter>
+    </ClInclude>
+    <ClInclude Include="Updates.h">
+      <Filter>Project and Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="UpscaleCard.h">
+      <Filter>Media\Upscaling</Filter>
+    </ClInclude>
+    <ClInclude Include="UpscaleLibraries.h">
+      <Filter>Media\Upscaling</Filter>
+    </ClInclude>
+    <ClInclude Include="Upscaler.h">
+      <Filter>Media\Upscaling</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="QuickCut.rc">
+      <Filter>Resources\Application</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Languages\ar.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\bn.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\de.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\es.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\fr.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\hi.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\id.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\it.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\ja.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\ko.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\pl.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\pt.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\tr.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\ur.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\vi.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+    <Text Include="Languages\zh.txt">
+      <Filter>Resources\Languages</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Resources\QuickCut.ico">
+      <Filter>Resources\Application</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\sample.png">
+      <Filter>Resources\Application</Filter>
+    </Content>
+    <Content Include="Resources\previews\sunny.png">
+      <Filter>Resources\Previews</Filter>
+    </Content>
+    <Content Include="Resources\previews\magenta.png">
+      <Filter>Resources\Previews</Filter>
+    </Content>
+    <Content Include="Resources\previews\city.png">
+      <Filter>Resources\Previews</Filter>
+    </Content>
+    <Content Include="Resources\transitions\from_golden_hour.png">
+      <Filter>Resources\Transitions</Filter>
+    </Content>
+    <Content Include="Resources\transitions\to_golden_hour.png">
+      <Filter>Resources\Transitions</Filter>
+    </Content>
+    <Content Include="Resources\transitions\from_pink_city.png">
+      <Filter>Resources\Transitions</Filter>
+    </Content>
+    <Content Include="Resources\transitions\to_pink_city.png">
+      <Filter>Resources\Transitions</Filter>
+    </Content>
+    <Content Include="Resources\transitions\from_waterfall.png">
+      <Filter>Resources\Transitions</Filter>
+    </Content>
+    <Content Include="Resources\transitions\to_waterfall.png">
+      <Filter>Resources\Transitions</Filter>
+    </Content>
+    <Content Include="Resources\transitions\from_colosseum.png">
+      <Filter>Resources\Transitions</Filter>
+    </Content>
+    <Content Include="Resources\transitions\to_colosseum.png">
+      <Filter>Resources\Transitions</Filter>
+    </Content>
+    <Content Include="Resources\particles\smoke_1.png">
+      <Filter>Resources\Particles</Filter>
+    </Content>
+    <Content Include="Resources\particles\smoke_2.png">
+      <Filter>Resources\Particles</Filter>
+    </Content>
+    <Content Include="Resources\particles\smoke_3.png">
+      <Filter>Resources\Particles</Filter>
+    </Content>
+    <Content Include="Resources\particles\smoke_4.png">
+      <Filter>Resources\Particles</Filter>
+    </Content>
+    <Content Include="Resources\particles\smoke_5.png">
+      <Filter>Resources\Particles</Filter>
+    </Content>
+    <Content Include="Resources\particles\smoke_6.png">
+      <Filter>Resources\Particles</Filter>
+    </Content>
+    <Content Include="Resources\particles\smoke_7.png">
+      <Filter>Resources\Particles</Filter>
+    </Content>
+    <Content Include="ffmpeg\ffmpeg.exe">
+      <Filter>Resources\FFmpeg</Filter>
+    </Content>
+    <Content Include="ffmpeg\ffprobe.exe">
+      <Filter>Resources\FFmpeg</Filter>
+    </Content>
+    <Content Include="ffmpeg\LICENSE.txt">
+      <Filter>Resources\FFmpeg</Filter>
+    </Content>
+    <Content Include="..\LICENSE.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+    <Content Include="..\THIRD-PARTY.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+    <Content Include="libraries\Upscalers\amd_fidelityfx_loader_dx12.dll">
+      <Filter>Resources\Libraries\Upscalers</Filter>
+    </Content>
+    <Content Include="libraries\Upscalers\amd_fidelityfx_upscaler_dx12.dll">
+      <Filter>Resources\Libraries\Upscalers</Filter>
+    </Content>
+    <Content Include="libraries\Upscalers\amd_fidelityfx_framegeneration_dx12.dll">
+      <Filter>Resources\Libraries\Upscalers</Filter>
+    </Content>
+    <Content Include="libraries\Upscalers\libxess.dll">
+      <Filter>Resources\Libraries\Upscalers</Filter>
+    </Content>
+    <Content Include="libraries\Upscalers\nvngx_dlss.dll">
+      <Filter>Resources\Libraries\Upscalers</Filter>
+    </Content>
+    <Content Include="libraries\Subject\onnxruntime.dll">
+      <Filter>Resources\Libraries\Subject</Filter>
+    </Content>
+    <Content Include="libraries\Subject\silueta.onnx">
+      <Filter>Resources\Libraries\Subject</Filter>
+    </Content>
+    <Content Include="libraries\Speech\ggml-base-q5_1.bin">
+      <Filter>Resources\Libraries\Speech</Filter>
+    </Content>
+    <Content Include="libraries\Speech\Release\whisper-cli.exe">
+      <Filter>Resources\Libraries\Speech</Filter>
+    </Content>
+    <Content Include="libraries\Speech\Release\whisper.dll">
+      <Filter>Resources\Libraries\Speech</Filter>
+    </Content>
+    <Content Include="libraries\Speech\Release\ggml.dll">
+      <Filter>Resources\Libraries\Speech</Filter>
+    </Content>
+    <Content Include="libraries\Speech\Release\ggml-base.dll">
+      <Filter>Resources\Libraries\Speech</Filter>
+    </Content>
+    <Content Include="libraries\Speech\Release\ggml-cpu.dll">
+      <Filter>Resources\Libraries\Speech</Filter>
+    </Content>
+    <Content Include="libraries\Licenses\AMD FidelityFX.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+    <Content Include="libraries\Licenses\AMD FidelityFX third party.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+    <Content Include="libraries\Licenses\Intel XeSS.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+    <Content Include="libraries\Licenses\Intel XeSS third party.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+    <Content Include="libraries\Licenses\NVIDIA DLSS.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+    <Content Include="libraries\Licenses\ONNX Runtime.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+    <Content Include="libraries\Licenses\ONNX Runtime third party.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+    <Content Include="libraries\Licenses\Subject recognition.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+    <Content Include="libraries\Licenses\whisper.cpp.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+    <Content Include="libraries\Licenses\Translator.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+    <Content Include="libraries\Licenses\Translator third party.txt">
+      <Filter>Resources\Licenses</Filter>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="QuickCut.manifest">
+      <Filter>Resources\Application</Filter>
+    </Manifest>
+  </ItemGroup>
+</Project>

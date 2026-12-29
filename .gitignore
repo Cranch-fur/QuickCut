@@ -1,0 +1,36 @@
+# Visual Studio and MSBuild
+.vs/
+x64/
+Release/
+Debug/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.ipch
+*.iobj
+*.ipdb
+*.pdb
+*.ilk
+*.obj
+*.idb
+*.exp
+*.tlog
+*.log
+*.lastbuildstate
+*.recipe
+
+# Installer output
+Installer/QuickCut Setup.exe
+Installer/*.exe
+
+# Libraries downloaded by QuickCut/libraries/Get.cmd
+QuickCut/libraries/Upscalers/
+QuickCut/libraries/Subject/
+QuickCut/libraries/Speech/
+QuickCut/libraries/Translate/*/
+QuickCut/libraries/*.zip
+QuickCut/libraries/*.tgz
+*.part

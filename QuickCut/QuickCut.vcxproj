@@ -1,0 +1,600 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{a1b2c3d4-2222-4a5b-9c6d-000000000002}</ProjectGuid>
+    <RootNamespace>QuickCut</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <!-- The library is built by its own solution, next to this one. -->
+  <PropertyGroup>
+    <LightWinUI3CPPSource>..\..\LightWinUI3CPP\LightWinUI3CPP</LightWinUI3CPPSource>
+    <LightWinUI3CPPLibDir Condition="'$(Platform)'=='x64'">..\..\LightWinUI3CPP\x64\$(Configuration)</LightWinUI3CPPLibDir>
+    <LightWinUI3CPPLibDir Condition="'$(Platform)'=='Win32'">..\..\LightWinUI3CPP\$(Configuration)</LightWinUI3CPPLibDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <TargetName>QuickCut</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <TargetName>QuickCut</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <TargetName>QuickCut</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <TargetName>QuickCut</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;NOMINMAX;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(LightWinUI3CPPSource);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>dxgi.lib;LightWinUI3CPP.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(LightWinUI3CPPLibDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;NOMINMAX;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(LightWinUI3CPPSource);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>dxgi.lib;LightWinUI3CPP.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(LightWinUI3CPPLibDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;NOMINMAX;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(LightWinUI3CPPSource);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>dxgi.lib;LightWinUI3CPP.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(LightWinUI3CPPLibDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;NOMINMAX;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(LightWinUI3CPPSource);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>dxgi.lib;LightWinUI3CPP.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(LightWinUI3CPPLibDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AgentDialog.cpp" />
+    <ClCompile Include="AgentProtocol.cpp" />
+    <ClCompile Include="AgentServer.cpp" />
+    <ClCompile Include="Cameras.cpp" />
+    <ClCompile Include="Captions.cpp" />
+    <ClCompile Include="Chapters.cpp" />
+    <ClCompile Include="ClipPanel.cpp" />
+    <ClCompile Include="ComputerSound.cpp" />
+    <ClCompile Include="CrashReport.cpp" />
+    <ClCompile Include="CurveEditor.cpp" />
+    <ClCompile Include="Downloads.cpp" />
+    <ClCompile Include="EditorAgent.cpp" />
+    <ClCompile Include="EditorCache.cpp" />
+    <ClCompile Include="EditorCameras.cpp" />
+    <ClCompile Include="EditorCompounds.cpp" />
+    <ClCompile Include="EditorControls.cpp" />
+    <ClCompile Include="EditorDetails.cpp" />
+    <ClCompile Include="EditorExport.cpp" />
+    <ClCompile Include="EditorMediaList.cpp" />
+    <ClCompile Include="EditorMenus.cpp" />
+    <ClCompile Include="EditorMeters.cpp" />
+    <ClCompile Include="EditorParts.cpp" />
+    <ClCompile Include="EditorPlatforms.cpp" />
+    <ClCompile Include="EditorPopups.cpp" />
+    <ClCompile Include="EditorQueue.cpp" />
+    <ClCompile Include="EditorSound.cpp" />
+    <ClCompile Include="EditorStutters.cpp" />
+    <ClCompile Include="EditorSubjects.cpp" />
+    <ClCompile Include="EditorTour.cpp" />
+    <ClCompile Include="EditorTranscript.cpp" />
+    <ClCompile Include="FrameMotion.cpp" />
+    <ClCompile Include="GraphicsCard.cpp" />
+    <ClCompile Include="HdrLights.cpp" />
+    <ClCompile Include="Json.cpp" />
+    <ClCompile Include="LookPainter.cpp" />
+    <ClCompile Include="MediaExport.cpp" />
+    <ClCompile Include="MediaHardware.cpp" />
+    <ClCompile Include="MediaLabels.cpp" />
+    <ClCompile Include="MediaParts.cpp" />
+    <ClCompile Include="MediaPictures.cpp" />
+    <ClCompile Include="MediaStreams.cpp" />
+    <ClCompile Include="MediaTools.cpp" />
+    <ClCompile Include="MessageBox.cpp" />
+    <ClCompile Include="MusicBeats.cpp" />
+    <ClCompile Include="PictureScaling.cpp" />
+    <ClCompile Include="PreviewCache.cpp" />
+    <ClCompile Include="ProxyFiles.cpp" />
+    <ClCompile Include="ReadyLooks.cpp" />
+    <ClCompile Include="SettingsPanel.cpp" />
+    <ClCompile Include="SoundAnalysis.cpp" />
+    <ClCompile Include="SoundMixer.cpp" />
+    <ClCompile Include="SpeechVoices.cpp" />
+    <ClCompile Include="StutterFinder.cpp" />
+    <ClCompile Include="SubjectFinder.cpp">
+      <Optimization Condition="'$(Configuration)'=='Debug'">MaxSpeed</Optimization>
+      <BasicRuntimeChecks Condition="'$(Configuration)'=='Debug'">Default</BasicRuntimeChecks>
+      <DebugInformationFormat Condition="'$(Configuration)'=='Debug'">ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ClCompile Include="Templates.cpp" />
+    <ClCompile Include="Cover.cpp" />
+    <ClCompile Include="TextPanel.cpp" />
+    <ClCompile Include="TextSettings.cpp" />
+    <ClCompile Include="TransitionPanel.cpp" />
+    <ClCompile Include="ToolPanels.cpp" />
+    <ClCompile Include="ScreenRecorder.cpp" />
+    <ClCompile Include="EditorTools.cpp" />
+    <ClCompile Include="EditorProject.cpp" />
+    <ClCompile Include="Settings.cpp" />
+    <ClCompile Include="SettingsDialog.cpp" />
+    <ClCompile Include="ClipRenderer.cpp">
+      <Optimization Condition="'$(Configuration)'=='Debug'">MaxSpeed</Optimization>
+      <BasicRuntimeChecks Condition="'$(Configuration)'=='Debug'">Default</BasicRuntimeChecks>
+      <DebugInformationFormat Condition="'$(Configuration)'=='Debug'">ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ClCompile Include="TextRenderer.cpp">
+      <Optimization Condition="'$(Configuration)'=='Debug'">MaxSpeed</Optimization>
+      <BasicRuntimeChecks Condition="'$(Configuration)'=='Debug'">Default</BasicRuntimeChecks>
+      <DebugInformationFormat Condition="'$(Configuration)'=='Debug'">ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ClCompile Include="ClipSettings.cpp" />
+    <ClCompile Include="EditorClips.cpp" />
+    <ClCompile Include="EditorLayout.cpp" />
+    <ClCompile Include="EditorPlayer.cpp" />
+    <ClCompile Include="EditorScene.cpp" />
+    <ClCompile Include="FrameLoader.cpp" />
+    <ClCompile Include="Icons.cpp" />
+    <ClCompile Include="Keyframes.cpp" />
+    <ClCompile Include="MotionAnalysis.cpp">
+      <Optimization Condition="'$(Configuration)'=='Debug'">MaxSpeed</Optimization>
+      <BasicRuntimeChecks Condition="'$(Configuration)'=='Debug'">Default</BasicRuntimeChecks>
+      <DebugInformationFormat Condition="'$(Configuration)'=='Debug'">ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ClCompile Include="ProjectFile.cpp" />
+    <ClCompile Include="PropertyList.cpp" />
+    <ClCompile Include="Scene.cpp" />
+    <ClCompile Include="SoundRecorder.cpp" />
+    <ClCompile Include="Timeline.cpp" />
+    <ClCompile Include="QuickCutApp.cpp" />
+    <ClCompile Include="Editor.cpp" />
+    <ClCompile Include="EditorLibrary.cpp" />
+    <ClCompile Include="EditorTabs.cpp" />
+    <ClCompile Include="EditorTasks.cpp" />
+    <ClCompile Include="EditorTexts.cpp" />
+    <ClCompile Include="Gallery.cpp" />
+    <ClCompile Include="Home.cpp" />
+    <ClCompile Include="Hotkeys.cpp" />
+    <ClCompile Include="Language.cpp" />
+    <ClCompile Include="LanguageRussian.cpp" />
+    <ClCompile Include="Looks.cpp" />
+    <ClCompile Include="LoadingOverlay.cpp" />
+    <ClCompile Include="Media.cpp" />
+    <ClCompile Include="Shell.cpp" />
+    <ClCompile Include="SoundLibrary.cpp" />
+    <ClCompile Include="SvgImage.cpp" />
+    <ClCompile Include="TimelineItems.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Translator.cpp" />
+    <ClCompile Include="TrendTexts.cpp" />
+    <ClCompile Include="TrendTransitions.cpp" />
+    <ClCompile Include="Updates.cpp" />
+    <ClCompile Include="UpscaleCard.cpp" />
+    <ClCompile Include="UpscaleLibraries.cpp" />
+    <ClCompile Include="Upscaler.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="QuickCut.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Languages\ar.txt" />
+    <Text Include="Languages\bn.txt" />
+    <Text Include="Languages\de.txt" />
+    <Text Include="Languages\es.txt" />
+    <Text Include="Languages\fr.txt" />
+    <Text Include="Languages\hi.txt" />
+    <Text Include="Languages\id.txt" />
+    <Text Include="Languages\it.txt" />
+    <Text Include="Languages\ja.txt" />
+    <Text Include="Languages\ko.txt" />
+    <Text Include="Languages\pl.txt" />
+    <Text Include="Languages\pt.txt" />
+    <Text Include="Languages\tr.txt" />
+    <Text Include="Languages\ur.txt" />
+    <Text Include="Languages\vi.txt" />
+    <Text Include="Languages\zh.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Resources\QuickCut.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AgentDialog.h" />
+    <ClInclude Include="AgentProtocol.h" />
+    <ClInclude Include="AgentServer.h" />
+    <ClInclude Include="Cameras.h" />
+    <ClInclude Include="Captions.h" />
+    <ClInclude Include="Chapters.h" />
+    <ClInclude Include="ClipPanel.h" />
+    <ClInclude Include="ComputerSound.h" />
+    <ClInclude Include="CrashReport.h" />
+    <ClInclude Include="CurveEditor.h" />
+    <ClInclude Include="Downloads.h" />
+    <ClInclude Include="EditorMeters.h" />
+    <ClInclude Include="EditorParts.h" />
+    <ClInclude Include="EditorTour.h" />
+    <ClInclude Include="EditorTranscript.h" />
+    <ClInclude Include="Fsr\ffx_api.h" />
+    <ClInclude Include="Fsr\ffx_api_dx12.h" />
+    <ClInclude Include="Fsr\ffx_api_types.h" />
+    <ClInclude Include="Fsr\ffx_framegeneration.h" />
+    <ClInclude Include="Fsr\ffx_framegeneration_api_types.h" />
+    <ClInclude Include="Fsr\ffx_upscale.h" />
+    <ClInclude Include="FrameMotion.h" />
+    <ClInclude Include="GraphicsCard.h" />
+    <ClInclude Include="HdrLights.h" />
+    <ClInclude Include="Json.h" />
+    <ClInclude Include="LookPainter.h" />
+    <ClInclude Include="MediaParts.h" />
+    <ClInclude Include="MusicBeats.h" />
+    <ClInclude Include="PictureScaling.h" />
+    <ClInclude Include="PreviewCache.h" />
+    <ClInclude Include="ProxyFiles.h" />
+    <ClInclude Include="ReadyLooks.h" />
+    <ClInclude Include="SettingsPanel.h" />
+    <ClInclude Include="MessageBox.h" />
+    <ClInclude Include="SoundAnalysis.h" />
+    <ClInclude Include="SoundMixer.h" />
+    <ClInclude Include="SpeechVoices.h" />
+    <ClInclude Include="StutterFinder.h" />
+    <ClInclude Include="SubjectFinder.h" />
+    <ClInclude Include="Templates.h" />
+    <ClInclude Include="Cover.h" />
+    <ClInclude Include="TextPanel.h" />
+    <ClInclude Include="TextRenderer.h" />
+    <ClInclude Include="TextSettings.h" />
+    <ClInclude Include="TransitionPanel.h" />
+    <ClInclude Include="ToolPanels.h" />
+    <ClInclude Include="Settings.h" />
+    <ClInclude Include="SettingsDialog.h" />
+    <ClInclude Include="ScreenRecorder.h" />
+    <ClInclude Include="ClipRenderer.h" />
+    <ClInclude Include="ClipSettings.h" />
+    <ClInclude Include="FrameLoader.h" />
+    <ClInclude Include="Icons.h" />
+    <ClInclude Include="Keyframes.h" />
+    <ClInclude Include="MotionAnalysis.h" />
+    <ClInclude Include="ProjectFile.h" />
+    <ClInclude Include="PropertyList.h" />
+    <ClInclude Include="Scene.h" />
+    <ClInclude Include="SoundRecorder.h" />
+    <ClInclude Include="Timeline.h" />
+    <ClInclude Include="QuickCutApp.h" />
+    <ClInclude Include="LaunchOptions.h" />
+    <ClInclude Include="Editor.h" />
+    <ClInclude Include="EditorLibrary.h" />
+    <ClInclude Include="Gallery.h" />
+    <ClInclude Include="Home.h" />
+    <ClInclude Include="Hotkeys.h" />
+    <ClInclude Include="Language.h" />
+    <ClInclude Include="Looks.h" />
+    <ClInclude Include="LoadingOverlay.h" />
+    <ClInclude Include="Media.h" />
+    <ClInclude Include="Shell.h" />
+    <ClInclude Include="SoundLibrary.h" />
+    <ClInclude Include="SvgImage.h" />
+    <ClInclude Include="TimelineItems.h" />
+    <ClInclude Include="ThirdParty\nanosvg\nanosvg.h" />
+    <ClInclude Include="ThirdParty\nanosvg\nanosvgrast.h" />
+    <ClInclude Include="ThirdParty\onnxruntime\onnxruntime_c_api.h" />
+    <ClInclude Include="Translator.h" />
+    <ClInclude Include="TrendTexts.h" />
+    <ClInclude Include="TrendTransitions.h" />
+    <ClInclude Include="Updates.h" />
+    <ClInclude Include="UpscaleCard.h" />
+    <ClInclude Include="UpscaleLibraries.h" />
+    <ClInclude Include="Upscaler.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="QuickCut.manifest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\sample.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Preview pictures of the effects, filters and transitions, see EditorTabs.cpp. -->
+    <Content Include="Resources\previews\sunny.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\previews\magenta.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\previews\city.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\transitions\from_golden_hour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\transitions\to_golden_hour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\transitions\from_pink_city.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\transitions\to_pink_city.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\transitions\from_waterfall.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\transitions\to_waterfall.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\transitions\from_colosseum.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\transitions\to_colosseum.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Smoke sprites for the TNT smoke transition: Minecraft particle textures, see THIRD-PARTY.txt. -->
+    <Content Include="Resources\particles\smoke_1.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\particles\smoke_2.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\particles\smoke_3.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\particles\smoke_4.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\particles\smoke_5.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\particles\smoke_6.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\particles\smoke_7.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Bundled FFmpeg backend: copied next to QuickCut.exe so the app is self-contained. -->
+    <Content Include="ffmpeg\ffmpeg.exe">
+      <Link>ffmpeg\ffmpeg.exe</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ffmpeg\ffprobe.exe">
+      <Link>ffmpeg\ffprobe.exe</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ffmpeg\LICENSE.txt">
+      <Link>ffmpeg\LICENSE.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Whoever gets the program also gets its license. -->
+    <Content Include="..\LICENSE.txt">
+      <Link>libraries\Licenses\QuickCut.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\THIRD-PARTY.txt">
+      <Link>libraries\Licenses\Parts by others.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- The libraries for upscaling, subtitles and cutting out, all of them 64-bit. libraries\Get.cmd fetches those that aren't there; the program can also download them itself. -->
+    <Content Include="libraries\Upscalers\amd_fidelityfx_loader_dx12.dll" Condition="'$(Platform)'=='x64' And Exists('libraries\Upscalers\amd_fidelityfx_loader_dx12.dll')">
+      <Link>libraries\Upscalers\amd_fidelityfx_loader_dx12.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Upscalers\amd_fidelityfx_upscaler_dx12.dll" Condition="'$(Platform)'=='x64' And Exists('libraries\Upscalers\amd_fidelityfx_upscaler_dx12.dll')">
+      <Link>libraries\Upscalers\amd_fidelityfx_upscaler_dx12.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Upscalers\amd_fidelityfx_framegeneration_dx12.dll" Condition="'$(Platform)'=='x64' And Exists('libraries\Upscalers\amd_fidelityfx_framegeneration_dx12.dll')">
+      <Link>libraries\Upscalers\amd_fidelityfx_framegeneration_dx12.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Upscalers\libxess.dll" Condition="'$(Platform)'=='x64' And Exists('libraries\Upscalers\libxess.dll')">
+      <Link>libraries\Upscalers\libxess.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Upscalers\nvngx_dlss.dll" Condition="'$(Platform)'=='x64' And Exists('libraries\Upscalers\nvngx_dlss.dll')">
+      <Link>libraries\Upscalers\nvngx_dlss.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Subject\onnxruntime.dll" Condition="'$(Platform)'=='x64' And Exists('libraries\Subject\onnxruntime.dll')">
+      <Link>libraries\Subject\onnxruntime.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Subject\silueta.onnx" Condition="'$(Platform)'=='x64' And Exists('libraries\Subject\silueta.onnx')">
+      <Link>libraries\Subject\silueta.onnx</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Speech\ggml-base-q5_1.bin" Condition="'$(Platform)'=='x64' And Exists('libraries\Speech\ggml-base-q5_1.bin')">
+      <Link>libraries\Speech\ggml-base-q5_1.bin</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Speech\Release\whisper-cli.exe" Condition="'$(Platform)'=='x64' And Exists('libraries\Speech\Release\whisper-cli.exe')">
+      <Link>libraries\Speech\Release\whisper-cli.exe</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Speech\Release\whisper.dll" Condition="'$(Platform)'=='x64' And Exists('libraries\Speech\Release\whisper.dll')">
+      <Link>libraries\Speech\Release\whisper.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Speech\Release\ggml.dll" Condition="'$(Platform)'=='x64' And Exists('libraries\Speech\Release\ggml.dll')">
+      <Link>libraries\Speech\Release\ggml.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Speech\Release\ggml-base.dll" Condition="'$(Platform)'=='x64' And Exists('libraries\Speech\Release\ggml-base.dll')">
+      <Link>libraries\Speech\Release\ggml-base.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Speech\Release\ggml-cpu.dll" Condition="'$(Platform)'=='x64' And Exists('libraries\Speech\Release\ggml-cpu.dll')">
+      <Link>libraries\Speech\Release\ggml-cpu.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Licenses\AMD FidelityFX.txt" Condition="'$(Platform)'=='x64' And Exists('libraries\Licenses\AMD FidelityFX.txt')">
+      <Link>libraries\Licenses\AMD FidelityFX.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Licenses\AMD FidelityFX third party.txt" Condition="'$(Platform)'=='x64' And Exists('libraries\Licenses\AMD FidelityFX third party.txt')">
+      <Link>libraries\Licenses\AMD FidelityFX third party.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Licenses\Intel XeSS.txt" Condition="'$(Platform)'=='x64' And Exists('libraries\Licenses\Intel XeSS.txt')">
+      <Link>libraries\Licenses\Intel XeSS.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Licenses\Intel XeSS third party.txt" Condition="'$(Platform)'=='x64' And Exists('libraries\Licenses\Intel XeSS third party.txt')">
+      <Link>libraries\Licenses\Intel XeSS third party.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Licenses\NVIDIA DLSS.txt" Condition="'$(Platform)'=='x64' And Exists('libraries\Licenses\NVIDIA DLSS.txt')">
+      <Link>libraries\Licenses\NVIDIA DLSS.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Licenses\ONNX Runtime.txt" Condition="'$(Platform)'=='x64' And Exists('libraries\Licenses\ONNX Runtime.txt')">
+      <Link>libraries\Licenses\ONNX Runtime.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Licenses\ONNX Runtime third party.txt" Condition="'$(Platform)'=='x64' And Exists('libraries\Licenses\ONNX Runtime third party.txt')">
+      <Link>libraries\Licenses\ONNX Runtime third party.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Licenses\Subject recognition.txt" Condition="'$(Platform)'=='x64' And Exists('libraries\Licenses\Subject recognition.txt')">
+      <Link>libraries\Licenses\Subject recognition.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Licenses\whisper.cpp.txt" Condition="'$(Platform)'=='x64' And Exists('libraries\Licenses\whisper.cpp.txt')">
+      <Link>libraries\Licenses\whisper.cpp.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Licenses\Translator.txt" Condition="'$(Platform)'=='x64' And Exists('libraries\Licenses\Translator.txt')">
+      <Link>libraries\Licenses\Translator.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="libraries\Licenses\Translator third party.txt" Condition="'$(Platform)'=='x64' And Exists('libraries\Licenses\Translator third party.txt')">
+      <Link>libraries\Licenses\Translator third party.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <!-- Says what to do when the library was not built yet. -->
+  <Target Name="CheckLightWinUI3CPP" BeforeTargets="PrepareForBuild">
+    <Error Condition="!Exists('$(LightWinUI3CPPLibDir)\LightWinUI3CPP.lib')" Text="LightWinUI3CPP.lib is not in $(LightWinUI3CPPLibDir). Build LightWinUI3CPP.sln for $(Configuration)|$(Platform) first." />
+  </Target>
+  <!-- The translator with all of its languages. -->
+  <Target Name="CopyTranslator" AfterTargets="Build" Condition="'$(Platform)'=='x64'">
+    <ItemGroup>
+      <TranslatorFile Include="libraries\Translate\**\*.exe;libraries\Translate\**\*.bin;libraries\Translate\**\*.spm" />
+    </ItemGroup>
+    <Copy SourceFiles="@(TranslatorFile)" DestinationFiles="@(TranslatorFile->'$(OutDir)libraries\Translate\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

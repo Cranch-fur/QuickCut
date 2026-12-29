@@ -1,0 +1,417 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="App">
+      <UniqueIdentifier>{366FB6EF-8A29-5917-8357-4DA8692A4B0D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor">
+      <UniqueIdentifier>{C27AE3F3-BD4F-5F96-8246-871512A25A33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Core">
+      <UniqueIdentifier>{12A22D5E-7CBA-5DB4-8CDA-0B73A094C53E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Timeline">
+      <UniqueIdentifier>{394064AF-56CD-5F0A-BAC9-BA052172A77E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Playback and Export">
+      <UniqueIdentifier>{6A5E9184-6558-5F01-9406-4C370E64E28F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Panels">
+      <UniqueIdentifier>{4BBAAD0B-ABBD-5EA8-980F-630F63122E6F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Library">
+      <UniqueIdentifier>{6DBB0FAF-6F22-5822-8CAE-D370462790B4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Text and Speech">
+      <UniqueIdentifier>{10CA359A-77A2-55F9-BCB2-B30BD2AD753D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor\Tools">
+      <UniqueIdentifier>{13DE15E5-F420-5C99-8D4A-05C9B70578FB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Agent">
+      <UniqueIdentifier>{09869B8F-D95B-5AAB-B9F5-F0132816A09E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Timeline">
+      <UniqueIdentifier>{D917392D-6B0F-5913-9FFB-3E5A668DC1A0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Media">
+      <UniqueIdentifier>{E65853EF-B6E1-54D4-BF4C-A7746D44BD99}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Media\Core">
+      <UniqueIdentifier>{58736024-87B4-5972-9E9B-AB83FA15D0C4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Media\Export">
+      <UniqueIdentifier>{2077E3C2-1D8B-5BC3-9895-6108BC8EA293}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Media\Effects">
+      <UniqueIdentifier>{8EBFCD36-5265-57D7-B49F-38B0C0F8781A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Media\Upscaling">
+      <UniqueIdentifier>{632520F8-6E9E-5338-9B14-950A70056901}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sound">
+      <UniqueIdentifier>{559DDBEA-5887-54C2-8AB4-1109DBADDA15}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Project and Settings">
+      <UniqueIdentifier>{53EC7696-2074-573B-8B96-998F1E1DB21A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Tests">
+      <UniqueIdentifier>{0896CA4B-66F3-5684-8B6A-19E428D94DF4}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ExportTests.cpp">
+      <Filter>Tests</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp">
+      <Filter>Tests</Filter>
+    </ClCompile>
+    <ClCompile Include="PictureTests.cpp">
+      <Filter>Tests</Filter>
+    </ClCompile>
+    <ClCompile Include="ProjectTests.cpp">
+      <Filter>Tests</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundTests.cpp">
+      <Filter>Tests</Filter>
+    </ClCompile>
+    <ClCompile Include="TimelineTests.cpp">
+      <Filter>Tests</Filter>
+    </ClCompile>
+    <ClCompile Include="ToolTests.cpp">
+      <Filter>Tests</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Captions.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Cameras.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Chapters.cpp">
+      <Filter>Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\CurveEditor.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorCache.cpp">
+      <Filter>Editor\Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorCameras.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\PreviewCache.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Templates.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Cover.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\ClipPanel.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\ComputerSound.cpp">
+      <Filter>Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\CrashReport.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Downloads.cpp">
+      <Filter>Project and Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorCompounds.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorControls.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorDetails.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorExport.cpp">
+      <Filter>Editor\Playback and Export</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorMediaList.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorMenus.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorMeters.cpp">
+      <Filter>Editor\Playback and Export</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorParts.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorPlatforms.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorPopups.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorQueue.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorSound.cpp">
+      <Filter>Editor\Playback and Export</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorSubjects.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorTranscript.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\GraphicsCard.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Json.cpp">
+      <Filter>Project and Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\LookPainter.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\FrameMotion.cpp">
+      <Filter>Media\Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\PictureScaling.cpp">
+      <Filter>Media\Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\UpscaleCard.cpp">
+      <Filter>Media\Upscaling</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\UpscaleLibraries.cpp">
+      <Filter>Media\Upscaling</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Upscaler.cpp">
+      <Filter>Media\Upscaling</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\ReadyLooks.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\TrendTexts.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\TrendTransitions.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\MediaExport.cpp">
+      <Filter>Media\Export</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\MediaHardware.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\MediaLabels.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\MediaParts.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\MediaPictures.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\MediaStreams.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\MediaTools.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\MessageBox.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\ProxyFiles.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\SettingsPanel.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\SoundAnalysis.cpp">
+      <Filter>Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\SoundMixer.cpp">
+      <Filter>Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\SpeechVoices.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\SubjectFinder.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\TextPanel.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\TextSettings.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\TransitionPanel.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\ToolPanels.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\ScreenRecorder.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorTools.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorProject.cpp">
+      <Filter>Editor\Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Settings.cpp">
+      <Filter>Project and Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\SettingsDialog.cpp">
+      <Filter>Project and Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\ClipRenderer.cpp">
+      <Filter>Media\Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\TextRenderer.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\ClipSettings.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorClips.cpp">
+      <Filter>Editor\Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorLayout.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorPlayer.cpp">
+      <Filter>Editor\Playback and Export</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorScene.cpp">
+      <Filter>Editor\Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\FrameLoader.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Icons.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Keyframes.cpp">
+      <Filter>Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\MotionAnalysis.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\ProjectFile.cpp">
+      <Filter>Project and Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\PropertyList.cpp">
+      <Filter>Editor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Scene.cpp">
+      <Filter>Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\SoundRecorder.cpp">
+      <Filter>Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Timeline.cpp">
+      <Filter>Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Translator.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\HdrLights.cpp">
+      <Filter>Media\Effects</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\QuickCutApp.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Editor.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorLibrary.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorTabs.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorStutters.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\AgentDialog.cpp">
+      <Filter>Agent</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\AgentProtocol.cpp">
+      <Filter>Agent</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\AgentServer.cpp">
+      <Filter>Agent</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorAgent.cpp">
+      <Filter>Agent</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorTour.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\StutterFinder.cpp">
+      <Filter>Editor\Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorTasks.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\EditorTexts.cpp">
+      <Filter>Editor\Text and Speech</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Gallery.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Home.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Hotkeys.cpp">
+      <Filter>Editor\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Language.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\LanguageRussian.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Looks.cpp">
+      <Filter>Editor\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\MusicBeats.cpp">
+      <Filter>Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Media.cpp">
+      <Filter>Media\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Shell.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\LoadingOverlay.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\SoundLibrary.cpp">
+      <Filter>Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\SvgImage.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\TimelineItems.cpp">
+      <Filter>Timeline</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\Updates.cpp">
+      <Filter>Project and Settings</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Tests.h">
+      <Filter>Tests</Filter>
+    </ClInclude>
+    <ClInclude Include="..\QuickCut\LaunchOptions.h">
+      <Filter>App</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Tests.rc">
+      <Filter>Tests</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

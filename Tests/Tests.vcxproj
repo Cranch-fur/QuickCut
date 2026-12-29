@@ -1,0 +1,315 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{a1b2c3d4-3333-4a5b-9c6d-000000000003}</ProjectGuid>
+    <RootNamespace>Tests</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <!-- The library is built by its own solution, next to this one. -->
+  <PropertyGroup>
+    <LightWinUI3CPPSource>..\..\LightWinUI3CPP\LightWinUI3CPP</LightWinUI3CPPSource>
+    <LightWinUI3CPPLibDir Condition="'$(Platform)'=='x64'">..\..\LightWinUI3CPP\x64\$(Configuration)</LightWinUI3CPPLibDir>
+    <LightWinUI3CPPLibDir Condition="'$(Platform)'=='Win32'">..\..\LightWinUI3CPP\$(Configuration)</LightWinUI3CPPLibDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <TargetName>Tests</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <TargetName>Tests</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <TargetName>Tests</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <TargetName>Tests</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;NOMINMAX;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>..\QuickCut;$(LightWinUI3CPPSource);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>dxgi.lib;LightWinUI3CPP.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(LightWinUI3CPPLibDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;NOMINMAX;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>..\QuickCut;$(LightWinUI3CPPSource);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>dxgi.lib;LightWinUI3CPP.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(LightWinUI3CPPLibDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;NOMINMAX;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>..\QuickCut;$(LightWinUI3CPPSource);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>dxgi.lib;LightWinUI3CPP.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(LightWinUI3CPPLibDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;NOMINMAX;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>..\QuickCut;$(LightWinUI3CPPSource);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>dxgi.lib;LightWinUI3CPP.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(LightWinUI3CPPLibDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="ExportTests.cpp" />
+    <ClCompile Include="Main.cpp" />
+    <ClCompile Include="PictureTests.cpp" />
+    <ClCompile Include="ProjectTests.cpp" />
+    <ClCompile Include="SoundTests.cpp" />
+    <ClCompile Include="TimelineTests.cpp" />
+    <ClCompile Include="ToolTests.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Tests.h" />
+    <ClInclude Include="..\QuickCut\LaunchOptions.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Tests.rc" />
+  </ItemGroup>
+  <!-- The files of the program, all but the one that starts it. -->
+  <ItemGroup>
+    <ClCompile Include="..\QuickCut\Captions.cpp" />
+    <ClCompile Include="..\QuickCut\Cameras.cpp" />
+    <ClCompile Include="..\QuickCut\Chapters.cpp" />
+    <ClCompile Include="..\QuickCut\CurveEditor.cpp" />
+    <ClCompile Include="..\QuickCut\EditorCache.cpp" />
+    <ClCompile Include="..\QuickCut\EditorCameras.cpp" />
+    <ClCompile Include="..\QuickCut\PreviewCache.cpp" />
+    <ClCompile Include="..\QuickCut\Templates.cpp" />
+    <ClCompile Include="..\QuickCut\Cover.cpp" />
+    <ClCompile Include="..\QuickCut\ClipPanel.cpp" />
+    <ClCompile Include="..\QuickCut\ComputerSound.cpp" />
+    <ClCompile Include="..\QuickCut\CrashReport.cpp" />
+    <ClCompile Include="..\QuickCut\Downloads.cpp" />
+    <ClCompile Include="..\QuickCut\EditorCompounds.cpp" />
+    <ClCompile Include="..\QuickCut\EditorControls.cpp" />
+    <ClCompile Include="..\QuickCut\EditorDetails.cpp" />
+    <ClCompile Include="..\QuickCut\EditorExport.cpp" />
+    <ClCompile Include="..\QuickCut\EditorMediaList.cpp" />
+    <ClCompile Include="..\QuickCut\EditorMenus.cpp" />
+    <ClCompile Include="..\QuickCut\EditorMeters.cpp" />
+    <ClCompile Include="..\QuickCut\EditorParts.cpp" />
+    <ClCompile Include="..\QuickCut\EditorPlatforms.cpp" />
+    <ClCompile Include="..\QuickCut\EditorPopups.cpp" />
+    <ClCompile Include="..\QuickCut\EditorQueue.cpp" />
+    <ClCompile Include="..\QuickCut\EditorSound.cpp" />
+    <ClCompile Include="..\QuickCut\EditorSubjects.cpp" />
+    <ClCompile Include="..\QuickCut\EditorTranscript.cpp" />
+    <ClCompile Include="..\QuickCut\GraphicsCard.cpp" />
+    <ClCompile Include="..\QuickCut\Json.cpp" />
+    <ClCompile Include="..\QuickCut\LookPainter.cpp" />
+    <ClCompile Include="..\QuickCut\FrameMotion.cpp" />
+    <ClCompile Include="..\QuickCut\PictureScaling.cpp" />
+    <ClCompile Include="..\QuickCut\UpscaleCard.cpp" />
+    <ClCompile Include="..\QuickCut\UpscaleLibraries.cpp" />
+    <ClCompile Include="..\QuickCut\Upscaler.cpp" />
+    <ClCompile Include="..\QuickCut\ReadyLooks.cpp" />
+    <ClCompile Include="..\QuickCut\TrendTexts.cpp" />
+    <ClCompile Include="..\QuickCut\TrendTransitions.cpp" />
+    <ClCompile Include="..\QuickCut\MediaExport.cpp" />
+    <ClCompile Include="..\QuickCut\MediaHardware.cpp" />
+    <ClCompile Include="..\QuickCut\MediaLabels.cpp" />
+    <ClCompile Include="..\QuickCut\MediaParts.cpp" />
+    <ClCompile Include="..\QuickCut\MediaPictures.cpp" />
+    <ClCompile Include="..\QuickCut\MediaStreams.cpp" />
+    <ClCompile Include="..\QuickCut\MediaTools.cpp" />
+    <ClCompile Include="..\QuickCut\MessageBox.cpp" />
+    <ClCompile Include="..\QuickCut\ProxyFiles.cpp" />
+    <ClCompile Include="..\QuickCut\SettingsPanel.cpp" />
+    <ClCompile Include="..\QuickCut\SoundAnalysis.cpp" />
+    <ClCompile Include="..\QuickCut\SoundMixer.cpp" />
+    <ClCompile Include="..\QuickCut\SpeechVoices.cpp" />
+    <ClCompile Include="..\QuickCut\SubjectFinder.cpp">
+      <Optimization Condition="'$(Configuration)'=='Debug'">MaxSpeed</Optimization>
+      <BasicRuntimeChecks Condition="'$(Configuration)'=='Debug'">Default</BasicRuntimeChecks>
+      <DebugInformationFormat Condition="'$(Configuration)'=='Debug'">ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\TextPanel.cpp" />
+    <ClCompile Include="..\QuickCut\TextSettings.cpp" />
+    <ClCompile Include="..\QuickCut\TransitionPanel.cpp" />
+    <ClCompile Include="..\QuickCut\ToolPanels.cpp" />
+    <ClCompile Include="..\QuickCut\ScreenRecorder.cpp" />
+    <ClCompile Include="..\QuickCut\EditorTools.cpp" />
+    <ClCompile Include="..\QuickCut\EditorProject.cpp" />
+    <ClCompile Include="..\QuickCut\Settings.cpp" />
+    <ClCompile Include="..\QuickCut\SettingsDialog.cpp" />
+    <ClCompile Include="..\QuickCut\ClipRenderer.cpp">
+      <Optimization Condition="'$(Configuration)'=='Debug'">MaxSpeed</Optimization>
+      <BasicRuntimeChecks Condition="'$(Configuration)'=='Debug'">Default</BasicRuntimeChecks>
+      <DebugInformationFormat Condition="'$(Configuration)'=='Debug'">ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\TextRenderer.cpp">
+      <Optimization Condition="'$(Configuration)'=='Debug'">MaxSpeed</Optimization>
+      <BasicRuntimeChecks Condition="'$(Configuration)'=='Debug'">Default</BasicRuntimeChecks>
+      <DebugInformationFormat Condition="'$(Configuration)'=='Debug'">ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\ClipSettings.cpp" />
+    <ClCompile Include="..\QuickCut\EditorClips.cpp" />
+    <ClCompile Include="..\QuickCut\EditorLayout.cpp" />
+    <ClCompile Include="..\QuickCut\EditorPlayer.cpp" />
+    <ClCompile Include="..\QuickCut\EditorScene.cpp" />
+    <ClCompile Include="..\QuickCut\FrameLoader.cpp" />
+    <ClCompile Include="..\QuickCut\Icons.cpp" />
+    <ClCompile Include="..\QuickCut\Keyframes.cpp" />
+    <ClCompile Include="..\QuickCut\MotionAnalysis.cpp">
+      <Optimization Condition="'$(Configuration)'=='Debug'">MaxSpeed</Optimization>
+      <BasicRuntimeChecks Condition="'$(Configuration)'=='Debug'">Default</BasicRuntimeChecks>
+      <DebugInformationFormat Condition="'$(Configuration)'=='Debug'">ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ClCompile Include="..\QuickCut\ProjectFile.cpp" />
+    <ClCompile Include="..\QuickCut\PropertyList.cpp" />
+    <ClCompile Include="..\QuickCut\Scene.cpp" />
+    <ClCompile Include="..\QuickCut\SoundRecorder.cpp" />
+    <ClCompile Include="..\QuickCut\Timeline.cpp" />
+    <ClCompile Include="..\QuickCut\Translator.cpp" />
+    <ClCompile Include="..\QuickCut\HdrLights.cpp" />
+    <ClCompile Include="..\QuickCut\QuickCutApp.cpp" />
+    <ClCompile Include="..\QuickCut\Editor.cpp" />
+    <ClCompile Include="..\QuickCut\EditorLibrary.cpp" />
+    <ClCompile Include="..\QuickCut\EditorTabs.cpp" />
+    <ClCompile Include="..\QuickCut\EditorStutters.cpp" />
+    <ClCompile Include="..\QuickCut\AgentDialog.cpp" />
+    <ClCompile Include="..\QuickCut\AgentProtocol.cpp" />
+    <ClCompile Include="..\QuickCut\AgentServer.cpp" />
+    <ClCompile Include="..\QuickCut\EditorAgent.cpp" />
+    <ClCompile Include="..\QuickCut\EditorTour.cpp" />
+    <ClCompile Include="..\QuickCut\StutterFinder.cpp" />
+    <ClCompile Include="..\QuickCut\EditorTasks.cpp" />
+    <ClCompile Include="..\QuickCut\EditorTexts.cpp" />
+    <ClCompile Include="..\QuickCut\Gallery.cpp" />
+    <ClCompile Include="..\QuickCut\Home.cpp" />
+    <ClCompile Include="..\QuickCut\Hotkeys.cpp" />
+    <ClCompile Include="..\QuickCut\Language.cpp" />
+    <ClCompile Include="..\QuickCut\LanguageRussian.cpp" />
+    <ClCompile Include="..\QuickCut\Looks.cpp" />
+    <ClCompile Include="..\QuickCut\MusicBeats.cpp" />
+    <ClCompile Include="..\QuickCut\Media.cpp" />
+    <ClCompile Include="..\QuickCut\Shell.cpp" />
+    <ClCompile Include="..\QuickCut\LoadingOverlay.cpp" />
+    <ClCompile Include="..\QuickCut\SoundLibrary.cpp" />
+    <ClCompile Include="..\QuickCut\SvgImage.cpp" />
+    <ClCompile Include="..\QuickCut\TimelineItems.cpp" />
+    <ClCompile Include="..\QuickCut\Updates.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <!-- Says what to do when the library was not built yet. -->
+  <Target Name="CheckLightWinUI3CPP" BeforeTargets="PrepareForBuild">
+    <Error Condition="!Exists('$(LightWinUI3CPPLibDir)\LightWinUI3CPP.lib')" Text="LightWinUI3CPP.lib is not in $(LightWinUI3CPPLibDir). Build LightWinUI3CPP.sln for $(Configuration)|$(Platform) first." />
+  </Target>
+</Project>

@@ -1,0 +1,111 @@
+diff --git a/inference/marian-fork/src/3rd_party/ExceptionWithCallStack.cpp b/inference/marian-fork/src/3rd_party/ExceptionWithCallStack.cpp
+index 3ce38a2..6fe0384 100644
+--- a/inference/marian-fork/src/3rd_party/ExceptionWithCallStack.cpp
++++ b/inference/marian-fork/src/3rd_party/ExceptionWithCallStack.cpp
+@@ -13,7 +13,7 @@
+ #ifndef NOMINMAX
+ #define NOMINMAX
+ #endif
+-#include <Windows.h>
++#include <windows.h>
+ #include "DbgHelp.h"
+ #pragma warning(pop)
+ #else
+diff --git a/inference/marian-fork/src/3rd_party/pathie-cpp/src/entry_iterator.cpp b/inference/marian-fork/src/3rd_party/pathie-cpp/src/entry_iterator.cpp
+index baaf539..2c2214c 100644
+--- a/inference/marian-fork/src/3rd_party/pathie-cpp/src/entry_iterator.cpp
++++ b/inference/marian-fork/src/3rd_party/pathie-cpp/src/entry_iterator.cpp
+@@ -37,7 +37,7 @@
+ #include <errno.h>
+ #include <stdexcept>
+ #elif defined(_WIN32)
+-#include <Windows.h>
++#include <windows.h>
+ #else
+ #error Unsupported system
+ #endif
+diff --git a/inference/marian-fork/src/3rd_party/pathie-cpp/src/temp.cpp b/inference/marian-fork/src/3rd_party/pathie-cpp/src/temp.cpp
+index ae51bf8..922a4ca 100644
+--- a/inference/marian-fork/src/3rd_party/pathie-cpp/src/temp.cpp
++++ b/inference/marian-fork/src/3rd_party/pathie-cpp/src/temp.cpp
+@@ -8,7 +8,7 @@
+ #include <sys/types.h>
+ #include <unistd.h>
+ #elif defined(_WIN32)
+-#include <Windows.h>
++#include <windows.h>
+ #else
+ #error Unsupported system
+ #endif
+diff --git a/inference/marian-fork/src/command/marian_decoder.cpp b/inference/marian-fork/src/command/marian_decoder.cpp
+index 1621a7f..062a7f6 100644
+--- a/inference/marian-fork/src/command/marian_decoder.cpp
++++ b/inference/marian-fork/src/command/marian_decoder.cpp
+@@ -3,7 +3,7 @@
+ #include "translator/translator.h"
+ #include "common/timer.h"
+ #ifdef _WIN32
+-#include <Windows.h>
++#include <windows.h>
+ #endif
+ 
+ int main(int argc, char** argv) {
+diff --git a/inference/marian-fork/src/common/timer.h b/inference/marian-fork/src/common/timer.h
+index d03c0cc..df356eb 100644
+--- a/inference/marian-fork/src/common/timer.h
++++ b/inference/marian-fork/src/common/timer.h
+@@ -12,7 +12,7 @@ namespace timer {
+ static inline std::string currentDate() {
+   std::time_t now = std::chrono::system_clock::to_time_t(std::chrono::system_clock::now());
+   char date[100] = {0};
+-  std::strftime(date, sizeof(date), "%F %X %z", std::localtime(&now));
++  std::strftime(date, sizeof(date), "%Y-%m-%d %X %z", std::localtime(&now));
+   return date;
+ }
+ 
+diff --git a/inference/src/app/CMakeLists.txt b/inference/src/app/CMakeLists.txt
+index 43e77c9..b471b26 100644
+--- a/inference/src/app/CMakeLists.txt
++++ b/inference/src/app/CMakeLists.txt
+@@ -1,2 +1,5 @@
+-add_executable(translator-cli translator_cli.cpp)
+-target_link_libraries(translator-cli PRIVATE bergamot-translator-source)
++add_executable(Translator Translator.cpp)
++target_link_libraries(Translator PRIVATE bergamot-translator-source)
++if(WIN32)
++  target_link_libraries(Translator PRIVATE shlwapi shell32)
++endif()
+diff --git a/inference/src/translator/aligned.h b/inference/src/translator/aligned.h
+index 200793f..a44e232 100644
+--- a/inference/src/translator/aligned.h
++++ b/inference/src/translator/aligned.h
+@@ -1,9 +1,9 @@
+ #pragma once
+ #include <cstdlib>
+ #include <new>
+-#ifdef _MSC_VER
++#ifdef _WIN32
+ // Ensure _HAS_EXCEPTIONS is defined
+-#include <vcruntime.h>
++
+ #include <malloc.h>
+ #endif
+ 
+@@ -22,7 +22,7 @@ template <class T> class AlignedVector {
+ 
+     explicit AlignedVector(std::size_t size, std::size_t alignment = 64 /* CPU cares about this */)
+       : size_(size) {
+-#ifdef _MSC_VER
++#ifdef _WIN32
+       mem_ = static_cast<T*>(_aligned_malloc(size * sizeof(T), alignment));
+       if (!mem_) {
+ #  if (defined(_MSC_VER) && !defined(__clang__)) ? (_HAS_EXCEPTIONS) : (__EXCEPTIONS)
+@@ -76,7 +76,7 @@ template <class T> class AlignedVector {
+     ReturnType *as() { return reinterpret_cast<ReturnType*>(mem_); }
+ 
+     void release() {
+-#ifdef _MSC_VER
++#ifdef _WIN32
+       _aligned_free(mem_);
+ #else
+       std::free(mem_);
