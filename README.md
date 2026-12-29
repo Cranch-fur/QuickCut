@@ -2,7 +2,11 @@
 
 # QuickCut
 
+Tired of CapCut's network dependency, usage-data collection and a ton of ads? Meet QuickCut: my free, open-source, independent answer to that.
+
 QuickCut is a video editor for Windows. It is small, it starts fast, and it works without the internet. You can use it to cut videos, add effects and texts, and export the result.
+
+![QuickCut editor](Screenshot.png)
 
 ## Requirements
 
